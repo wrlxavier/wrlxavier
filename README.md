@@ -1,60 +1,28 @@
-<div>
-    <div>
-        <h1>
-            <picture><img width="32" height="32" src="./assets/linkedin-logo.gif"></picture>
-            Hi, I'm 
-            <a href="https://www.linkedin.com/in/warley-xavier-a8b8811b7/" target="_blank">
-                <strong>Warley Xavier</strong>
-            </a>
-        </h1>
-    </div>
-</div>
+# Warley Xavier
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00E0BA&vCenter=true&width=600&height=30&lines=%24+LangGraph%3A+conditional+multi-agent+graphs;%24+Router+chatbot+with+5%2B+agents;%24+Supervisor+pattern+with+LangChain;%24+Human-in-the-loop+checkpoints;%24+Custom+keyword-based+RAG+design;%24+Hybrid+RAG%3A+BM25+%2B+embeddings;%24+pgvector+for+semantic+search;%24+Cross-encoder+reranking+pipelines;%24+Corrective+RAG+with+fallback+logic;%24+RAGAS+%26+Langfuse+for+evaluation;%24+OpenAI+SDK+%26+Claude+API;%24+Pydantic+structured+outputs;%24+Redis-backed+async+processing;%24+Clean+Architecture%3A+domain+to+API;%24+FastAPI+%2B+PostgreSQL+%2B+Alembic;%24+Dockerized+with+Compose+%26+Nginx;%24+Structured+logs+%26+correlation+IDs;%24+Ruff%2C+mypy+%26+pytest+quality+gates;%24+CI+pipelines+via+GitHub+Actions;%24+k6+load+testing+for+real+APIs)](https://git.io/typing-svg)
+**AI Engineer & Data Scientist** building production multi-agent systems, RAG pipelines, and applied ML — from statistical validation to measurable business impact.
 
+I design reliable, testable AI systems grounded in software engineering (Clean Architecture, FastAPI, Docker) and quantitative evaluation. Background in Control & Automation Engineering (UFMG), bridging applied research and production delivery.
 
-AI Engineer building multi-agent systems and RAG pipelines for production, from architecture to measurable business impact.
+## Production Impact *(proprietary systems, private code)*
 
-I design and ship LLM-based multi-agent systems (OpenAI SDK, LangGraph, LangChain) and backend services in Python/FastAPI following Clean Architecture, with Redis, Docker, and async processing. My focus is production-grade AI systems, reliable and testable, not just working in a demo.
+- **Auto insurance sales chatbot (Router, 5+ agents):** Built in Python with the OpenAI SDK (no orchestration framework) and custom keyword-based RAG. Reached ~5.2% conversion in v1 vs. ~4.5% commercial team benchmark.
+- **Customer loyalty chatbot (Supervisor):** Built with LangGraph and LangChain on WhatsApp; accounted for ~70% of customer gift redemptions in the latest analysis.
 
-<img src="https://capsule-render.vercel.app/api?type=soft&height=1&color=gradient&customColorList=4&section=header&reversal=true" width="100%">
+## Featured Projects
 
-### Featured projects
+| Project | Problem & Approach | Key Evidence |
+| :--- | :--- | :--- |
+| **[insurance-claims-multiagent-rag](https://github.com/wrlxavier/insurance-claims-multiagent-rag)** *(active dev)* | Multi-agent claims assistant over 1,700+ pages of real Brazilian auto policies (SUSEP). LangGraph conditional graph, hybrid RAG with reranking, human-in-the-loop. | Statistically validated PDF extraction, pre-retrieval golden set, public milestones & PRs. |
+| **[wifi-csi-presence-detection](https://github.com/wrlxavier/wifi-csi-presence-detection)** *(UFMG thesis, 2026)* | Device-free occupancy detection via Wi-Fi CSI (2× ESP32-S3, 162 subcarriers, HT40). 1,200 balanced windows and 648 statistical features from a single residential room. | Binary LDA Cohen's *d* = 12.64 + 3-class separability · [Zenodo dataset](https://zenodo.org/records/23960575) · submitted to SBrT 2026. |
+| **[fastapi-clean-architecture-api](https://github.com/wrlxavier/fastapi-clean-architecture-api)** | Pure software-design backend showcasing the same principles applied to AI systems: Clean Architecture, PostgreSQL, Docker Compose, Nginx. | Automated tests, type checking, containerized setup. |
 
-<div>
-    <div>
-        <h3>
-            <a href="https://github.com/wrlxavier/insurance-claims-multiagent-rag" target="_blank">
-                <picture><img width="24" height="24" src="./assets/fire.gif"></picture>
-                <strong>Insurance Claims Multi-Agent RAG (in development)</strong>
-            </a>
-        </h3>
-    </div>
-    <p>A classical RAG system with embeddings + similarity search, built with multi-agent orchestration to complement vector retrieval approaches in production scenarios.</p>
-</div>
+## Core Stack
 
-<div>
-    <div>
-        <h3>
-            <a href="https://github.com/wrlxavier/fastapi-clean-architecture-api" target="_blank">
-                <picture><img width="24" height="24" src="./assets/rocket.gif"></picture>
-                <strong>FastAPI Clean Architecture API</strong>
-            </a>
-        </h3>
-    </div>
-    <p>Same engineering principles I apply to AI systems, shown here from the pure software-design side: Clean Architecture, PostgreSQL, Docker Compose, Nginx, automated tests.</p>
-</div>
+- **AI & Agents:** LangGraph (state persistence, human-in-the-loop), LangChain, OpenAI SDK, Multi-agent systems (Router & Supervisor), RAG (hybrid search, pgvector, reranking).
+- **Data Science & ML:** Python, SQL, statistical validation & EDA, classical ML / LDA, Deep Learning, Grafana, Streamlit.
+- **Backend & Infrastructure:** FastAPI, Clean Architecture, PostgreSQL, Redis (async queues/caching), Docker, Docker Compose, Nginx.
 
-<img src="https://capsule-render.vercel.app/api?type=soft&height=1&color=gradient&customColorList=4&section=header&reversal=true" width="100%">
+---
 
-<!--
-
-### Let's connect!
-
-<div>
-    <a href="https://www.linkedin.com/in/warley-xavier-a8b8811b7/" target="_blank">
-        <picture><img width="48" height="48" src="./assets/linkedin-logo.gif"></picture>
-    </a>
-</div>
-
--->
+[LinkedIn](https://www.linkedin.com/in/warley-xavier-a8b8811b7/)
