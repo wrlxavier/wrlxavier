@@ -1,20 +1,17 @@
-# Warley Xavier
+## AI/ML Engineer · Production Multi-Agent Systems & Applied ML
 
-**AI & ML Engineer** · Belo Horizonte, Brazil · [LinkedIn](https://www.linkedin.com/in/warley-xavier-a8b8811b7/)
+4+ years building production AI, ML, and Python backends — with hands-on experience shipping multi-agent systems and RAG pipelines grounded in Clean Architecture and quantitative evaluation. Background in Control & Automation Engineering (UFMG). 
 
-Building production multi-agent systems, RAG pipelines, and tabular ML engineering solutions, from statistical validation and MLOps to measurable business impact. I design reliable, testable AI systems grounded in software engineering (Clean Architecture, FastAPI, Docker) and quantitative evaluation. Background in Control & Automation Engineering (UFMG), bridging applied research and production delivery.
+Let's connect on [LinkedIn](https://www.linkedin.com/in/warley-xavier-a8b8811b7/).
 
-Previously worked on proprietary AI and data services in active use, with attention to error handling, observability, and maintainability.
+### Selected Projects
 
-## Featured Projects
 
-- **✈️ [flight-disruption-ml-multiagent](https://github.com/wrlxavier/flight-disruption-ml-multiagent)** *(active dev)* · Pre-flight severe delay risk prediction (T-2h) and proactive corporate travel triage over Brazilian ANAC VRA and METAR data, pairing calibrated LightGBM, TreeSHAP, and MLflow with FastAPI, FastMCP, LangGraph agents with deterministic guardrails, and a React TypeScript replay UI.
-- **🛡️ [insurance-claims-multiagent-rag](https://github.com/wrlxavier/insurance-claims-multiagent-rag)** · Multi-agent RAG over real Brazilian auto policies (SUSEP), focused on validated extraction, hybrid retrieval, and human-in-the-loop review.
-- **📡 [wifi-csi-presence-detection](https://github.com/wrlxavier/wifi-csi-presence-detection)** *(UFMG thesis, 2026)* · Device-free occupancy detection via Wi-Fi CSI, with a reproducible ML pipeline, open [Zenodo dataset](https://zenodo.org/records/23960575).
-- **🧩 [fastapi-clean-architecture-api](https://github.com/wrlxavier/fastapi-clean-architecture-api)** · FastAPI backend showcasing the engineering baseline behind my AI systems, built with Clean Architecture, automated tests, and Docker.
+| Project | Focus | Evidence |
+| :--- | :--- | :--- |
+| **[flight-disruption-ml-multiagent](https://github.com/wrlxavier/flight-disruption-ml-multiagent)** <br> *(active dev)* | Pre-flight severe delay risk scoring (T−2h) and proactive corporate travel triage on Brazilian ANAC VRA & METAR data (LightGBM, TreeSHAP, MLflow, FastMCP, LangGraph). | In progress — calibrated tabular ML, deterministic guardrails, replay UI |
+| **[insurance-claims-multiagent-rag](https://github.com/wrlxavier/insurance-claims-multiagent-rag)** | Audits motor-insurance claims against 30 SUSEP policy filings using hybrid RAG, reranking, and human-in-the-loop review (LangGraph, FastAPI, pgvector, Redis, Docker). | 92.3% Recall@10 · 100% exclusion recall · 93.8% faithfulness |
+| **[wifi-csi-presence-detection](https://github.com/wrlxavier/wifi-csi-presence-detection)** <br> *(UFMG thesis, 2026)* | Device-free occupancy detection via ESP32-S3 Wi-Fi CSI (no cameras or wearables), built as a reproducible ML pipeline (Python, scikit-learn, pytest). | F1 0.995 (full) / 0.976 with 97% fewer features · [Zenodo dataset](https://zenodo.org/records/23960575) |
+| **[fastapi-clean-architecture-api](https://github.com/wrlxavier/fastapi-clean-architecture-api)** | Production backend foundation for my AI systems with Clean Architecture and reverse-proxy deployment (FastAPI, PostgreSQL, Alembic, Docker, Nginx, GitHub Actions CI). | Unit/integration suites · k6 load-test baseline · mypy/ruff checks |
 
-## Core Stack
-
-- **AI Engineering & Agents** · LangGraph, LangChain, OpenAI SDK, FastMCP, multi-agent systems, hybrid RAG, pgvector, reranking, quantitative evals.
-- **ML Engineering & Data** · Python, Polars, LightGBM, TreeSHAP, MLflow, SQL, statistical validation, probability calibration, Deep Learning.
-- **Backend, Infra & UI** · FastAPI, Clean Architecture, PostgreSQL, Redis, Docker, Nginx, React, TypeScript.
+> *Instead of scanning a stack keyword dump, check the projects above to see how I solve real business problems and deliver measurable value with applied AI.*
